@@ -10,6 +10,6 @@ settings, and a troubleshooting checklist.
 
 Entry for [Lock the Character, Lock the Look](https://make.fun/c/u-jackxyz72-lock-the-character-lock-the-look-5384e976) on make.fun.
 
-![competition](https://make.fun/badge/u-jackxyz72-lock-the-character-lock-the-look-5384e976.svg)
-![rank](https://make.fun/badge/u-jackxyz72-lock-the-character-lock-the-look-5384e976/arnesarizky/lock-the-look-formula/rank.svg)
-![reward](https://make.fun/badge/u-jackxyz72-lock-the-character-lock-the-look-5384e976/arnesarizky/lock-the-look-formula/reward.svg)
+[![competition](https://make.fun/badge/u-jackxyz72-lock-the-character-lock-the-look-5384e976.svg)](https://make.fun/c/u-jackxyz72-lock-the-character-lock-the-look-5384e976)
+[![rank](https://make.fun/badge/u-jackxyz72-lock-the-character-lock-the-look-5384e976/arnesasarizky/lock-the-look-formula/rank.svg)](https://make.fun/c/u-jackxyz72-lock-the-character-lock-the-look-5384e976)
+[![reward](https://make.fun/badge/u-jackxyz72-lock-the-character-lock-the-look-5384e976/arnesasarizky/lock-the-look-formula/reward.svg)](https://make.fun/c/u-jackxyz72-lock-the-character-lock-the-look-5384e976)
